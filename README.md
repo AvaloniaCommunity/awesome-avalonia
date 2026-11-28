@@ -89,6 +89,7 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 ### Data Transfer
 
 - [Camelotia](https://github.com/reactiveui/Camelotia) - Cross-platform demo file manager for cloud storage.
+- [FileCat](https://github.com/benny-cz/FileCat) - Cross-platform file manager with multiple panels and built-in file viewers.
 - [Jaya](https://github.com/waliarubal/Jaya) - Cross-platform file explorer application for Windows, Linux, and macOS operating systems.
 - [Purple Explorer](https://github.com/telstrapurple/PurpleExplorer) - A cross-platform desktop application to manage messages in Azure service bus and queue.
 
