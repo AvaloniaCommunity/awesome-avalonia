@@ -160,6 +160,7 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 
 ### Other
 
+- [Device Companion](https://github.com/oasaph/device-companion) - Open-source desktop companion for the Hrebos Osiris IF-603 mouse: battery, DPI, polling rate, input testing and per-app mappings on Windows and Linux.
 - [Komiic](https://github.com/afunc233/Komiic) - A cross-platform client for [Komiic.com](https://komiic.com)
 - [KubeUI](https://github.com/IvanJosipovic/KubeUI) - Kubernetes User Interface.
 - [Lemon.ShadowFiend](https://github.com/NeverMorewd/Lemon.ShadowFiend) - A Windows Rdp client.
