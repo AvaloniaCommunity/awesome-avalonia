@@ -240,6 +240,7 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [ShadUI](https://github.com/accntech/shad-ui) - A modern, beautiful, and intuitive UI library inspired by [shadcn/ui](https://ui.shadcn.com/) and [Suki UI Library](https://kikipoulet.github.io/SukiUI/).
 - [SukiUI](https://github.com/kikipoulet/SukiUI) - Avalonia UI Library with a flat design approach.
 - [WPFDarkTheme](https://github.com/AngryCarrot789/WPFDarkTheme) - A configurable compact soft dark theme for standard Avalonia and WPF controls.
+- [Xcalibur.Avalonia.ModernUI](https://www.nuget.org/packages/Xcalibur.Avalonia.ModernUI) - Modern UI (Metro) theme for Avalonia, bringing the classic Modern UI for WPF styling to Avalonia with Light and Dark variants.
 
 ### MVVM & MVP & MVU
 
@@ -255,6 +256,7 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [ReactiveMvvm](https://github.com/reactiveui/ReactiveMvvm) - Cross-platform ReactiveUI & PropertyChanged.Fody demo app.
 - [ReactiveValidation](https://github.com/Karnah/ReactiveValidation) - Validating properties with messages on UI using fluent-style rules.
 - [Stylet.Avalonia](https://github.com/sealoyal2018/stylet.avalonia) - A very lightweight but powerful ViewModel-First MVVM framework for Avalonia, inspired by Caliburn.Micro.
+- [Xcalibur.Extensions.MVVM.V2](https://www.nuget.org/packages/Xcalibur.Extensions.MVVM.V2) - Lightweight MVVM extensions for .NET, simplifying implementation of the MVVM pattern with reusable components and utilities.
 
 ### Charts & Plots & Diagrams
 
