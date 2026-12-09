@@ -155,7 +155,7 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 - [RoslynPad](https://github.com/aelij/RoslynPad) - A cross-platform C# editor based on Roslyn and AvalonEdit.
 - [SourceGit](https://github.com/sourcegit-scm/sourcegit) - A cross-platform Git desktop client.
 - [Syndiesis](https://github.com/Rekkonnect/Syndiesis) - A syntax (and more) visualizer for C# code powered by Roslyn.
-- [Textida](https://github.com/nks-hub/textida) - Cross-platform text editor that opens files larger than RAM, with a hex view and structured views for JSON, XML, YAML and CSV.
+- [Textida](https://github.com/nks-hub/textida) - Cross-platform text editor for files larger than RAM, with hex and structured data views.
 - [ULogViewer](https://github.com/carina-studio/ULogViewer) - Cross-platform universal log viewer which supports customizable logs reading/parsing/displaying.
 - [UVtools](https://github.com/sn4k3/UVtools) - A cross-platform MSLA/DLP, file analysis, calibration, repair, conversion, manipulation, image processing, stacked layers, openCV.
 
