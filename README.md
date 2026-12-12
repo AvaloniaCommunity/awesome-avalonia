@@ -160,6 +160,7 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 
 ### Other
 
+- [Echoes](https://github.com/SinaXhpm/Echoes) - Network tools for desktop and mobile: ping, traceroute, speed test, port scanner, DNS/WHOIS, SSL checker and uptime monitor.
 - [Komiic](https://github.com/afunc233/Komiic) - A cross-platform client for [Komiic.com](https://komiic.com)
 - [KubeUI](https://github.com/IvanJosipovic/KubeUI) - Kubernetes User Interface.
 - [Lemon.ShadowFiend](https://github.com/NeverMorewd/Lemon.ShadowFiend) - A Windows Rdp client.
