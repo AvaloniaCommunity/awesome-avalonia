@@ -215,6 +215,7 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 ### Localization / Translation / i18n
 
 - [Echoes](https://github.com/Voyonic-Systems/Echoes) - Simple, type-safe translations library.
+- [Jeek.Avalonia.Localization](https://github.com/tifish/Jeek.Avalonia.Localization) - Native AOT-safe localization with live switching, TSV/CSV/JSON/ResX, and source generator.
 
 ### Theme & Icons
 
