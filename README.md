@@ -194,6 +194,7 @@ Contributions are always welcome! Please take a look at the [Contribution Guidel
 
 ### Generic
 
+- [Ambit](https://github.com/Architrixs/ambit) - Interactive annotation and drawing library for Avalonia, with a platform-agnostic core and Skia-based rendering.
 - [AsyncImageLoader.Avalonia](https://github.com/AvaloniaUtils/AsyncImageLoader.Avalonia) - Provides asynchronous bitmap loading from web for Avalonia Image control and more.
 - [AsyncNavigation](https://github.com/NeverMorewd/AsyncNavigation) -  A lightweight asynchronous navigation framework based on Microsoft.Extensions.DependencyInjection.
 - [Avae.Browser.Essentials](https://github.com/cedric56/Avae.Browser.Essentials) - Port of Microsoft.Maui.Essentials for browser.
